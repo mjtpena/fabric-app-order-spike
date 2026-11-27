@@ -1,0 +1,47 @@
+1
+00:00:03,201 --> 00:00:06,918
+Taking holiday box orders by message makes it easy to promise
+
+2
+00:00:06,918 --> 00:00:11,001
+seventeen Friday pickups when royal icing needs eight hours to set.
+
+3
+00:00:11,952 --> 00:00:16,745
+Order Spike puts ten days of capacity onto brass ticket spikes under a
+
+4
+00:00:16,745 --> 00:00:21,812
+warm pass-through lamp, with each paper chit sized to its work in minutes.
+
+5
+00:00:22,616 --> 00:00:27,131
+Switching between Oven, Decorating, and Packing lenses shows which
+
+6
+00:00:27,131 --> 00:00:29,936
+stage is the real bottleneck on each day.
+
+7
+00:00:30,748 --> 00:00:34,731
+Customers never see other buyers; switching to Customer view
+
+8
+00:00:34,731 --> 00:00:37,918
+shows only the open capacity left on each spike.
+
+9
+00:00:38,728 --> 00:00:43,651
+In the Ordering window, every order chains backwards through packing, icing
+
+10
+00:00:43,651 --> 00:00:48,378
+set, decorating, cooling, baking, and dough rest before offering a slot.
+
+11
+00:00:49,177 --> 00:00:52,993
+In the Bake plan, cancelling a confirmed ticket immediately
+
+12
+00:00:52,993 --> 00:00:56,227
+promotes the first waitlisted order that now fits.
